@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Will You Be My Valentine?</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Welcome Page -->
+    <div id="welcome" class="page active">
+        <div class="container">
+            <h1>How much do you love me? Let's see! 💕</h1>
+            <p>Answer a few fun questions...</p>
+            <button id="start">Let's Go! 🚀</button>
+        </div>
+    </div>
+
+    <!-- Question 1 -->
+    <div id="q1" class="page">
+        <div class="container">
+            <h1>Question 1: Malai dekhey paxi kasto lagcha? 😳</h1>
+            <div class="options">
+                <button class="option" data-value="Hancy lagcha ni">Hancy lagcha ni</button>
+                <button class="option" data-value="Dharti ma mero lagi bhagwan aaunu bhayo jasto lagcha ni">Dharti ma mero lagi bhagwan aaunu bhayo jasto lagcha ni</button>
+                <button class="option" data-value="Atti maya lagcha ni">Atti maya lagcha ni</button>
+                <button class="option" data-value="I love you bhandim lagcha ni">I love you bhandim lagcha ni</button>
+            </div>
+            <div id="gif1" class="gif" style="display: none;">
+                <img src="https://media.giphy.com/media/3o7TKz9bX9v9Kz9z9z/giphy.gif" alt="Romantic hug GIF">
+                <p>🤗😘💕</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Question 2 -->
+    <div id="q2" class="page">
+        <div class="container">
+            <h1>Question 2: Yedi ma superhero bhako bhaye. Ma sanga k superpower hos jasto lagcha? 🦸‍♂️</h1>
+            <div class="options">
+                <button class="option" data-value="Udera angalo marney">Udera angalo marney</button>
+                <button class="option" data-value="Tarif ko sima nai n huney">Tarif ko sima nai n huney</button>
+                <button class="option" data-value="Sadai makha banauney">Sadai makha banauney</button>
+                <button class="option" data-value="Ya timro Dimag padhera aafno lagi maya badhauney">Ya timro Dimag padhera aafno lagi maya badhauney</button>
+            </div>
+            <div id="gif2" class="gif" style="display: none;">
+                <img src="https://media.giphy.com/media/l0MYt5jPR6QX5pnqM/giphy.gif" alt="Romantic kiss GIF">
+                <p>😍💋❤️</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Question 3 -->
+    <div id="q3" class="page">
+        <div class="container">
+            <h1>Question 3: Paxi k hola ta hamro? 😘</h1>
+            <div class="options">
+                <button class="option" data-value="J ni huna sakcha">J ni huna sakcha?</button>
+                <button class="option" data-value="J bhaye ni maya kahiley chuttina">J bhaye ni maya kahiley chuttina</button>
+                <button class="option" data-value="Aatut Maya chutiye paxi pani">Aatut Maya chutiye paxi pani</button>
+                <button class="option" data-value="K bhanam maya dekhauna n sakey ni sadai rahirahaney">K bhanam maya dekhauna n sakey ni sadai rahirahaney</button>
+            </div>
+            <div id="gif3" class="gif" style="display: none;">
+                <img src="https://media.giphy.com/media/26BRv0ThflsHCqDrG/giphy.gif" alt="Romantic blush GIF">
+                <p>😳🤭🔥</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Proposal -->
+    <div id="proposal" class="page">
+        <div class="container">
+            <h1>Will you be my Valentine? 💕</h1>
+            <div class="buttons">
+                <button id="yes">Yes! 😍</button>
+                <button id="no">No 😏</button>
+            </div>
+            <div id="response" style="display: none;">
+                <p>Yay! I love you! ❤️</p>
+                <p>Love from Pagal 💕</p>
+            </div>
+        </div>
+    </div>
+
+    <div id="hearts-container"></div>
+    <script src="script.js"></script>
+</body>
+</html>

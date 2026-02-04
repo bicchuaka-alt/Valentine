@@ -1,0 +1,113 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #ffe6e6;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    overflow: hidden;
+    width: 100vw; /* Full width */
+}
+
+.page {
+    display: none;
+    width: 100%;
+    height: 100%;
+}
+
+.page.active {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container {
+    text-align: center;
+    background: white;
+    padding: 40px; /* More padding for full-page feel */
+    border-radius: 15px;
+    box-shadow: 0 0 20px rgba(0,0,0,0.2);
+    animation: fadeIn 0.5s ease-in;
+    width: 90%; /* Takes most of the page */
+    max-width: 600px; /* But not too wide */
+    height: 80%; /* Full height feel */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(-10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+h1 {
+    color: #d63384;
+    font-size: 2em; /* Bigger for emphasis */
+    margin-bottom: 20px;
+}
+
+button {
+    margin: 15px auto;
+    padding: 15px 25px;
+    font-size: 18px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    display: block;
+    width: 80%;
+    max-width: 300px;
+}
+
+.option {
+    background: #f0f0f0;
+}
+
+.option:hover {
+    background: #e0e0e0;
+}
+
+#yes {
+    background-color: #28a745;
+    color: white;
+}
+
+#no {
+    background-color: #dc3545;
+    color: white;
+    position: relative;
+}
+
+#response {
+    animation: fadeIn 1s ease-in;
+}
+
+.gif {
+    margin-top: 30px;
+    animation: popIn 0.5s ease-in;
+}
+
+@keyframes popIn {
+    from { transform: scale(0); }
+    to { transform: scale(1); }
+}
+
+img {
+    max-width: 250px;
+    border-radius: 15px;
+}
+
+/* Floating hearts */
+.heart {
+    position: absolute;
+    font-size: 24px;
+    color: #ff69b4;
+    animation: floatUp 3s linear infinite;
+    pointer-events: none;
+}
+
+@keyframes floatUp {
+    0% { transform: translateY(100vh) rotate(0deg); opacity: 1; }
+    100% { transform: translateY(-100px) rotate(360deg); opacity: 0; }
+}
